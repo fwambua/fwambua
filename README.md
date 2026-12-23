@@ -25,7 +25,33 @@ My interdisciplinary background in education, mathematics, AI prompt writing, an
 
 ---
 
-## Featured Research Project
+## Featured AI and Cybersecurity Projects
+
+### AI-Powered Cybersecurity Threat Intelligence Assistant
+
+An AI-powered cybersecurity application that integrates Anthropic Claude, Python, and AbuseIPDB to automate IP reputation investigations, contextual threat assessments, and structured security reporting.
+
+**Key Features**
+
+- Live threat intelligence collection using AbuseIPDB.
+- Anthropic Claude API integration.
+- LLM tool calling and external API integration.
+- Structured AI-generated outputs.
+- Context-aware cybersecurity threat assessments.
+- Automated Markdown investigation reports.
+- Defensive security recommendations.
+- Environment-based API credential management.
+
+**Technologies:** Python, Anthropic Claude, AbuseIPDB, Jupyter Notebook, REST APIs, JSON, Markdown, and Mermaid.
+
+**Project Resources**
+
+- [GitHub Repository](https://github.com/fwambua/ai-cybersecurity-threat-intelligence)
+- [Version 1.0.0 Pre-release](https://github.com/fwambua/ai-cybersecurity-threat-intelligence/releases/tag/v1.0.0)
+- [Sample Threat Intelligence Report](https://github.com/fwambua/ai-cybersecurity-threat-intelligence/blob/v1.0.0/examples/sample_threat_report.md)
+
+> Developed for educational, research, and portfolio demonstration purposes. AI-generated security findings require independent verification before operational use.
+
 
 ### AI Response Quality and Safety Evaluation Framework
 
